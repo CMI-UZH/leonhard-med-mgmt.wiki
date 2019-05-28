@@ -1,9 +1,11 @@
 In order to get an account on the Leonhard Med computing environment, you need to do a couple things:
 
-1. **Read the "Leonhard Med Acceptable Use Policy"** in this repo. Print it, sign the bottom, and give it to Laura.
+1. Ask Laura to share the Leonhard Med Switchdrive folder with you, and make a Switchdrive account if you haven't already. 
+
+1. **Read the "Leonhard Med Acceptable Use Policy"** in the switchdrive folder. Print it, sign the bottom, and give it to Laura.
 
 1. **Make sure your computer is compliant for use with Leonhard Med.** This process depends on your OS:
-    - *If you have a Mac:* Complete the "MacOS LeoMed Checklist.pdf" in this repo. Print, sign, and give to Laura.
+    - *If you have a Mac:* Complete the "MacOS LeoMed Checklist.pdf" in the switchdrive folder. Print, sign, and give to Laura.
     - *If you don't have a Mac:* Read "Guidelines for ETH Leonhard Med Endpoints", and make sure your computer is in accordance with these guidelines. Print, sign, and give to Laura.
 
 1. **Create an ssh key for connecting to Leonhard Med.** Your ssh key must be protected by a passphrase, which must comply with the following ETH requirements:
